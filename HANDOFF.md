@@ -108,6 +108,7 @@ Branch: `seo-guides` · remote: https://github.com/TheRealLaksh/ResumeDeck.git
 
 ### Last 15 commits
 
+- `4b67f24` 2026-12-22 15:13 Update resume with Arklin, Tech Head role and Namma Space project
 - `5a43d8a` 2026-11-25 11:57 Handoff: correct guide word count
 - `42803bf` 2026-11-25 11:56 Expand 33 guides with interview prep and process sections (round 3)
 - `6fa940a` 2026-11-25 11:51 Expand guides with worked examples (round 2), update handoff
@@ -122,14 +123,10 @@ Branch: `seo-guides` · remote: https://github.com/TheRealLaksh/ResumeDeck.git
 - `fc78f9a` 2026-11-25 10:56 Remove IIT Madras from Education
 - `a7c2323` 2026-11-25 10:51 /laksh-mu now uses the app view with the Masters' Union template
 - `7db9b39` 2026-11-25 10:51 Add Masters' Union table template
-- `67131ca` 2026-11-25 10:51 Fix clipped logo wordmark
 
 ### Uncommitted changes at refresh time
 
 ```
-M HANDOFF.md
-M  src/laksh/classic.js
- M src/laksh/content.js
-M  src/laksh/mu.js
+M  src/laksh/content.js
 ```
 <!-- handoff:auto:end -->

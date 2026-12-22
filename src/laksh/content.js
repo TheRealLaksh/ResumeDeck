@@ -1,5 +1,5 @@
 // Everything on Laksh's own resume page (/laksh). Facts come from his LinkedIn profile and the Obsidian vault
-// (checked 18 Oct 2026). Rules: no client names (they belong to the agency), no phone number, no marks.
+// (checked 18 Oct 2026; updated from his December PDF on 22 Dec 2026). Rules: no client names (they belong to the agency), no phone number, no marks.
 // Each lens decides what the reader sees first: "client" (hiring a freelancer), "recruiter" (internships and
 // placements) and "dev" (engineers reading the work).
 
@@ -17,22 +17,22 @@ export const PERSON = {
   github: 'https://github.com/TheRealLaksh',
   portfolio: 'https://lakshpradhwani.com/',
   photo: '/laksh/photo.webp',
-  updated: '25 Nov 2026',
+  updated: '22 Dec 2026',
 };
 
 export const HEADLINE = {
-  client: 'Freelance full-stack developer. Websites, admin panels and AI features for businesses.',
-  recruiter: "Full-stack developer and B.Tech Data Science & AI student at Masters' Union.",
-  dev: 'TypeScript, React and Python. Offline-first apps, tested end to end.',
+  client: 'Full-stack developer and co-founder of Arklin. Websites, admin panels and AI features for businesses.',
+  recruiter: "Full-stack developer, co-founder of Arklin and B.Tech Data Science & AI student at Masters' Union.",
+  dev: 'TypeScript, React and Python. From phone video to walkable 3D, tested end to end.',
 };
 
 export const SUMMARY = {
   client:
     "I build company websites that your own team can run: fast, mobile-friendly, with a CMS admin panel, plus booking flows, Razorpay payments, dashboards and AI features on top. Based in Delhi NCR and working with clients across India. Every project is built in clear stages and tested before handover.",
   recruiter:
-    "B.Tech Data Science & AI student at Masters' Union (2026 to 2030) with a year of hands-on engineering: tech and growth intern at ShiftsDeal, web developer intern at Bestow (both ongoing), freelance developer, and four earlier internships in web development and AI/ML, including an 8-week IIT Madras data science programme. National-level shooter, former house captain and hackathon podium finisher.",
+    "B.Tech Data Science & AI student at Masters' Union (2026 to 2030) with hands-on engineering experience: co-founder of Arklin, a two-person web and app studio; Tech Head at ShiftsDeal; and earlier web development roles at Bestow, Unified Mentor and MoreYeahs. Led the team behind Parallax, a Namma Space finalist at Techfest IIT Bombay with Juspay, and reached the finals of four Techfest competitions in 2026. National-level shooter and former house captain.",
   dev:
-    "I write strict TypeScript and React, and Python and Django when the job needs a backend. Recent work: an offline-first calendar PWA with 43 Playwright end-to-end tests and axe accessibility audits, a framework-free web music player, a resume builder with a working ATS reader, and token-authenticated REST APIs. Comfortable across Node, SQL and MongoDB.",
+    "I write strict TypeScript and React, and Python and Django when the job needs a backend. Recent work: a pipeline that turns phone video into a walkable, searchable 3D twin with phone AR navigation, an offline-first calendar PWA with 43 Playwright end-to-end tests and axe accessibility audits, a framework-free web music player, a resume builder with a working ATS reader, and token-authenticated REST APIs. Comfortable across Node, SQL and MongoDB.",
 };
 
 export const STATS = [
@@ -47,15 +47,28 @@ const ALL = ['client', 'recruiter', 'dev'];
 
 export const EXPERIENCE = [
   {
+    id: 'arklin',
+    role: 'Co-founder',
+    org: 'Arklin',
+    place: 'Gurugram',
+    dates: 'Jul 2026 - Present',
+    lenses: ALL,
+    bullets: [
+      { t: 'Co-founded a two-person web and app studio building websites, online stores, apps and AI tools for businesses.', lenses: ALL },
+      { t: 'Lead the web side (company sites, admin panels, payments) and run client projects from first brief to launch.', lenses: ALL },
+    ],
+    tags: ['Websites', 'Apps', 'AI tools'],
+  },
+  {
     id: 'shiftsdeal',
-    role: 'Tech & Growth Intern',
+    role: 'Tech Head (joined as Tech and Growth Intern)',
     org: 'ShiftsDeal',
     place: 'Delhi, hybrid',
     dates: 'Aug 2026 - Present',
     lenses: ALL,
     bullets: [
       { t: 'Sole engineer at an early-stage venue-booking marketplace: built the website from scratch and took it to production, now listing 120+ venues.', lenses: ALL },
-      { t: 'Integrated Razorpay payments and ship new features every day.', lenses: ALL },
+      { t: 'Added Razorpay payments, a venue-owner dashboard, an admin panel and AI-assisted search; ship features and fixes daily.', lenses: ALL },
       { t: 'Manage SEO for the venue listings: page metadata, structured data and Search Console, so listings can be found on Google.', lenses: ALL },
       { t: 'Lead technology collaborations and integrations with large brands.', lenses: ['client', 'recruiter'] },
       { t: 'Support growth alongside the tech work: outreach calls, operations and social media.', lenses: ['client', 'recruiter'] },
@@ -64,31 +77,17 @@ export const EXPERIENCE = [
   },
   {
     id: 'bestow',
-    role: 'Web Developer Intern',
+    role: 'Web Developer, intern then freelance',
     org: 'Bestow',
     place: 'Remote',
-    dates: 'Sep 2026 - Present',
+    dates: 'Aug 2026 - Nov 2026',
     lenses: ALL,
     bullets: [
-      { t: 'Build company websites with CMS admin panels for the agency\'s clients, from UI design through testing to handover; 5+ sites delivered.', lenses: ALL },
-      { t: 'Test every admin panel end to end before handover, so clients\' own teams can update content without a developer.', lenses: ['recruiter', 'dev'] },
+      { t: 'Built 5+ company websites with custom CMS admin panels for the agency\'s clients, from UI design through testing to handover.', lenses: ALL },
+      { t: 'Tested every admin panel end to end before handover, so clients\' own teams can update content without a developer.', lenses: ['recruiter', 'dev'] },
       { t: 'MySQL-backed builds that each client\'s team can deploy and run themselves.', lenses: ['client', 'dev'] },
     ],
     tags: ['React', 'Next.js', 'Node.js', 'MySQL'],
-  },
-  {
-    id: 'freelance',
-    role: 'Freelance Full-Stack Developer',
-    org: 'Self-employed',
-    place: 'Delhi NCR, remote',
-    dates: '2026 - Present',
-    lenses: ALL,
-    bullets: [
-      { t: 'Build websites and admin panels for businesses, scoped, built, tested and handed over in clear stages.', lenses: ALL },
-      { t: 'Add booking flows, dashboards and Razorpay payments to the sites that need them.', lenses: ['client', 'dev'] },
-      { t: 'Build AI features on request: chat assistants, automation and computer vision.', lenses: ['client', 'dev'] },
-    ],
-    tags: ['React', 'Next.js', 'Razorpay', 'AI features'],
   },
   {
     id: 'unified',
@@ -110,7 +109,7 @@ export const EXPERIENCE = [
     dates: 'Aug 2025 - Oct 2025',
     lenses: ['recruiter', 'dev', 'client'],
     bullets: [
-      { t: '8-week programme (CODE IIT Madras, School Connect): data science, data engineering, supervised and unsupervised learning (KNN, K-Means, decision trees), neural networks and algorithmic problem-solving.', lenses: ALL },
+      { t: '8-week programme (CODE IIT Madras, School Connect): data science, data engineering, supervised and unsupervised learning (KNN, K-Means, decision trees), neural networks and algorithmic problem-solving. Take-home project commended.', lenses: ALL },
     ],
     tags: ['Python', 'NumPy', 'Pandas', 'scikit-learn'],
   },
@@ -142,6 +141,17 @@ export const EXPERIENCE = [
 
 // ---- Projects ----------------------------------------------------------------------------------------------
 export const PROJECTS = [
+  {
+    id: 'parallax',
+    name: 'Parallax',
+    kind: 'Phone video to walkable 3D twin (team of two)',
+    url: 'https://namma-space-finals.pages.dev',
+    host: 'namma-space-finals.pages.dev',
+    text: 'Led the team that turned iPhone video of a hall and lobby into a 3D twin you can walk through in the browser, with search across 38 places, obstacle-aware routes and phone AR navigation. Namma Space finalist, Techfest IIT Bombay, with Juspay.',
+    proof: '5.08M splats, 26.55 dB PSNR on 181 held-out frames, 1,406 of 1,406 routes found',
+    tags: ['Python', 'COLMAP', 'Gaussian splatting', 'WebGL'],
+    lenses: ALL,
+  },
   {
     id: 'calibridge',
     name: 'Calibridge',
@@ -217,9 +227,9 @@ export const SERVICES = [
 export const SKILLS = [
   { group: 'Front end', items: ['React', 'Next.js', 'TypeScript', 'JavaScript', 'HTML and CSS', 'Tailwind', 'PWA'] },
   { group: 'Back end', items: ['Node.js', 'Django', 'Python', 'REST APIs', 'Razorpay'] },
-  { group: 'Data', items: ['MySQL', 'PostgreSQL', 'MongoDB', 'Firebase', 'NumPy', 'Pandas', 'scikit-learn'] },
+  { group: 'Data', items: ['MySQL', 'PostgreSQL', 'MongoDB', 'Supabase', 'Firebase', 'NumPy', 'Pandas', 'scikit-learn'] },
   { group: 'Quality', items: ['Playwright', 'Vitest', 'axe accessibility', 'Git and GitHub'] },
-  { group: 'AI and vision', items: ['MediaPipe', 'OpenCV', 'KNN and K-Means', 'Prompt engineering'] },
+  { group: '3D, AI and vision', items: ['COLMAP', 'Gaussian splatting', 'Three.js', 'WebGL', 'MediaPipe', 'OpenCV', 'KNN and K-Means', 'Prompt engineering'] },
 ];
 
 // ---- Education (all of it, no marks) -------------------------------------------------------------------------
@@ -246,6 +256,8 @@ export const EDUCATION = [
 
 // ---- Achievements, certifications, volunteering ------------------------------------------------------------
 export const ACHIEVEMENTS = [
+  { year: '2026', t: 'Finalist in four Techfest IIT Bombay competitions: Namma Space (with Juspay), Anveshak, ZeroTrust AI (with Zscaler) and the Algo Trading Innovation Challenge' },
+  { year: '2026', t: 'First runner-up, Algo Trading Innovation Challenge (with Delta Exchange), Techfest IIT Bombay' },
   { year: '2023', t: 'Regional Winner, VVM National Science Competition; advanced to the national level' },
   { year: '2025', t: 'Top 100 nationwide, Sri Shakthi Online Space Quiz' },
   { year: '2025', t: '2nd place, Robowars at Impetus 2025' },
@@ -271,6 +283,12 @@ export const VOLUNTEER = [
 // ---- Changelog -----------------------------------------------------------------------------------------------
 // "git log" for the resume. Newest first. `del` lines are what the previous version said; `add` lines replace them.
 export const CHANGELOG = [
+  {
+    when: 'Dec 2026',
+    title: 'Arklin, Tech Head and four Techfest finals',
+    del: ['Tech & Growth Intern at ShiftsDeal', 'Freelance listed on its own'],
+    add: ['Co-founder of Arklin', 'Tech Head at ShiftsDeal', 'Parallax: phone video to a walkable 3D twin, Namma Space finalist', 'Bestow finished (Aug - Nov 2026)'],
+  },
   {
     when: 'Nov 2026',
     title: 'Bestow internship added, freelancing kept separate',
